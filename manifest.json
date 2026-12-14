@@ -1,0 +1,9 @@
+{
+  "id": "math-delimiters",
+  "name": "公式格式转换",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "点击左侧 ∑ 转换当前笔记中的 LaTeX 行内和独立公式。",
+  "author": "Codex",
+  "isDesktopOnly": false
+}
